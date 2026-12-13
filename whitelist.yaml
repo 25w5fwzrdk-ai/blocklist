@@ -31,3 +31,5 @@
   - url: "*.surge.sh"
   - url: revoke.cash
   - url: nftplus.io
+  - url: cirlyx.online
+- url: "*.cirlyx.online"
